@@ -1,5 +1,3 @@
-Welcome to the ghost-integration wiki!
-
 MASTER PROJECT ROADMAP
 Phase 1: Foundation (Today)
 DEV DEPARTMENT
@@ -139,4 +137,3 @@ Shared project management dashboard
 Daily standup for blockers
 Bi-weekly sprint retrospectives
 This LOB structure ensures aligned delivery across all departments with clear dependencies and measurable outcomes. Would you like me to elaborate on any specific area or adjust timelines based on your team's capacity?
-
